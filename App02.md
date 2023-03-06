@@ -73,15 +73,27 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 0 | Underweight  | height = 1.625, weight =  | BMI = |  |  |
-| 0 | Underweight  | height = 1.625, weight =  | BMI = |  |  |
-| 0 | Underweight  | height = 1.625, weight =  | BMI = |  |  |
-| 0 | Underweight  | height = 1.625, weight =  | BMI = |  |  |
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
-
+|01 | Underweight min | cm = 176.5, kg = 0 | BMI = 0 | 0 | Error message |
+|02 | Underweight max (cm and kg) | cm = 176.5, kg = 57.6| Underweight | Underweight | Accurate |
+|03 | Healthy min (cm and kg) | cm = 176.5, kg = 57.63 | Healthy | Healthy |  |
+|04 | Healthy max (am and kg) | cm = 176.5, kg = 77.54 | Healthy | Healthy |  |
+|05 | Overweight min (cm and kg) | cm = 176.5, kg = 77.857 | Overweight | Overweight |  |
+|06 | Overweight max (cm and kg) | cm = 176.5, kg =93.11 | Overweight | Overweight |  |
+|07 | Obese min (and cm kg) | cm = 176.5, kg = 93.15 | Obese | Obese |  |
+|08 | Underweight min | cm = 176.5, lbs = 0 | BMI = 0 | 0 | Error message |
+|09 | Underweight max (cm and kg) | cm = 176.5, lbs = 126.9863 | Underweight | Underweight | Accurate |
+|10 | Healthy min (cm and kg) | cm = 176.5, lbs = 127.0524 | Healthy | Healthy |  |
+|11 | Healthy max (am and kg) | cm = 176.5, lbs = 170.94644 | Healthy| Healthy |  |
+|12 | Overweight min (cm and kg) | cm = 176.5, lbs = 171.645303 | Overweight | Overweight |  |
+|13 | Overweight max (cm and kg) | cm = 176.5, lbs = 205.27241 | Overweight | Overweight |  |
+|14 | Obese min (and cm kg) | cm = 176.5, lbs = 205.3606 | Obese | Obese |  |
+|15 | Underweight min | cm = 176.5, st = 0 | BMI = 0 | 0 | Error message |
+|16 | Underweight max (cm and kg) | cm = 176.5, st = 9.070447| Underweight | Underweight | Accurate |
+|17 | Healthy min (cm and kg) | cm = 176.5, st = 9.07517155| Healthy | Healthy |  |
+|18 | Healthy max (am and kg) | cm = 176.5, st = 12.2104599| Healthy| Healthy |  |
+|19 | Overweight min (cm and kg) | cm = 176.5, st = 12.26037882| Overweight | Overweight |  |
+|20 | Overweight max (cm and kg) | cm = 176.5, st =14.6623152| Overweight | Overweight |  |
+|21 | Obese min (and cm kg) | cm = 176.5, st = 14.6686141| Obese | Obese |  |
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
