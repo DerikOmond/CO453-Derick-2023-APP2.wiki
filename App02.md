@@ -96,8 +96,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 |21 | Obese min (and cm kg) | cm = 176.5, st = 14.6686141| Obese | Obese |  |
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement - Combine feet and inches because rarely do people measure themselves seperatly.
+2. Limitation - Sizes are limited to the max size of the double data type.
+3. Improvement - Make the end more user friendly my seperating irrelivent parts.
+4. Extension - Combine with App1
+5. Extension - Add an option to select the prefered units (metric or imperial).
